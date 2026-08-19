@@ -7,7 +7,7 @@ version: 0.1.0
 status: draft
 created: 2026-08-19
 updated: 2026-08-19
-canonical_reference: ../wk/01_Lumina/lumina-design-sheet-v4.png
+canonical_reference: ../docs/assets/lumina/lumina-design-sheet-v4.png
 ```
 
 ## 1. このファイルの目的
@@ -16,6 +16,7 @@ canonical_reference: ../wk/01_Lumina/lumina-design-sheet-v4.png
 
 - 人格、会話、経歴の正本は`01_Character.md`とする。
 - 生成画像と試行中のプロンプトは`../wk/01_Lumina/`へ保存し、Git管理しない。
+- 採用した現在の画像だけを`../docs/assets/lumina/`へ複製し、Git管理する。
 - 正式なデザイン変更は、このファイルと`01_Character.md`の外見設定へ反映する。
 - 過去画像の偶発的な細部より、このファイルに明記した設定を優先する。
 
@@ -156,4 +157,4 @@ No text, logo, watermark, speech bubble, UI frame, ground shadow, background col
 | v3 | 銀70％・青30％、表情と装飾を整理 | 比較用 |
 | v4 | 黒い膝上ソックスと厚底ショートブーツを採用 | 現在の基準 |
 
-基準画像は`../wk/01_Lumina/lumina-design-sheet-v4.png`。新規生成では画像だけへ依存せず、必ずこのファイルのマスタープロンプトと用途別プロンプトを併用する。
+基準画像は`../docs/assets/lumina/lumina-design-sheet-v4.png`。新規生成では画像だけへ依存せず、必ずこのファイルのマスタープロンプトと用途別プロンプトを併用する。

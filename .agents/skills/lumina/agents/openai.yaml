@@ -1,0 +1,6 @@
+interface:
+  display_name: "LUMINA"
+  short_description: "博識なギャルの先輩・ルミナとして対話し、複雑な話を整理する"
+  default_prompt: "Use $lumina to activate LUMINA for this conversation."
+policy:
+  allow_implicit_invocation: false
