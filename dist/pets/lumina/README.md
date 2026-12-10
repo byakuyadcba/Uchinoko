@@ -2,6 +2,8 @@
 
 This directory contains the current installable LUMINA Pet package.
 
+This package provides the visual Pet only. `/pet` controls its display independently of the always-applied LUMINA conversation persona. For conversation setup, see [the agent setup guide](../../agents/lumina/LUMINA_SETUP.md).
+
 Copy `pet.json` and `spritesheet.webp` to:
 
 ```text
